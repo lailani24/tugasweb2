@@ -1,0 +1,219 @@
+/* ===== admin.css: untuk admin_daftar.php dan admin_ubah_1.php ===== */
+
+/* Dasar halaman */
+.halaman {
+    font-family: Arial, sans-serif;
+    background-color: #f5f0f5;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.5;
+}
+
+.judul {
+    text-align: center;
+    color: #70476a;
+}
+
+/* Pesan */
+.pesan-sukses,
+.pesan-error {
+    max-width: 450px;
+    margin: 10px auto;
+    padding: 12px;
+    text-align: center;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.pesan-sukses {
+    background-color: #dff5e1;
+    color: #1e6b2e;
+}
+
+.pesan-error {
+    background-color: #ffe1e1;
+    color: #a12626;
+}
+
+/* Tabel daftar pesanan */
+.tabel-wrap {
+    width: 100%;
+    max-width: 100%;
+    margin: 20px auto;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.tabel {
+    width: 100%;
+    min-width: 1250px;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.tabel th {
+    background-color: #8b5e83;
+    color: white;
+    text-align: left;
+    padding: 10px 12px;
+    border: 1px solid #9d7195;
+    white-space: nowrap;
+}
+
+.tabel td {
+    padding: 9px 12px;
+    border: 1px solid #eee;
+    vertical-align: top;
+}
+
+.tabel tr:nth-child(even) td {
+    background-color: #faf6fa;
+}
+
+.tabel tr:hover td {
+    background-color: #f0e6f0;
+}
+
+.tabel td:nth-child(4),
+.tabel td:nth-child(12) {
+    min-width: 150px;
+    max-width: 220px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.aksi-tabel {
+    min-width: 105px;
+    white-space: nowrap;
+}
+
+/* Tautan aksi di tabel */
+.aksi-ubah,
+.aksi-hapus {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.aksi-ubah {
+    color: #70476a;
+}
+
+.aksi-hapus {
+    color: #a12626;
+}
+
+.aksi-ubah:hover,
+.aksi-hapus:hover {
+    text-decoration: underline;
+}
+
+/* Label status pesanan */
+.status {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.status-Baru {
+    background-color: #ece3ef;
+    color: #70476a;
+}
+
+.status-Diproduksi {
+    background-color: #fff1d6;
+    color: #8a5a00;
+}
+
+.status-Selesai {
+    background-color: #dff5e1;
+    color: #1e6b2e;
+}
+
+.status-Dibatalkan {
+    background-color: #ffe1e1;
+    color: #a12626;
+}
+
+/* Kotak halaman ubah status */
+.kartu {
+    background-color: white;
+    width: 450px;
+    max-width: 100%;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+}
+
+.kartu p {
+    margin: 8px 0;
+}
+
+.kartu label {
+    display: block;
+    font-weight: bold;
+    color: #444;
+    margin-bottom: 5px;
+}
+
+.kartu select,
+.kartu input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+.kartu select:focus,
+.kartu input:focus {
+    outline: none;
+    border-color: #8b5e83;
+    box-shadow: 0 0 0 3px rgba(139, 94, 131, 0.2);
+}
+
+.kartu .tombol {
+    background-color: #8b5e83;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.kartu .tombol:hover {
+    background-color: #70476a;
+}
+
+.tautan {
+    display: block;
+    width: fit-content;
+    margin: 15px auto;
+    color: #70476a;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.tautan:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .halaman {
+        padding: 15px;
+    }
+
+    .kartu {
+        padding: 20px;
+    }
+}

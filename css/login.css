@@ -1,0 +1,112 @@
+/* ===== login.css: untuk login.php dan daftar.php ===== */
+
+.halaman {
+    font-family: Arial, sans-serif;
+    background-color: #f5f0f5;
+    color: #333;
+    margin: 0;
+    padding: 30px;
+    line-height: 1.5;
+}
+
+.judul {
+    text-align: center;
+    color: #70476a;
+}
+
+.pesan-sukses,
+.pesan-error {
+    max-width: 450px;
+    margin: 10px auto;
+    padding: 12px;
+    text-align: center;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.pesan-sukses {
+    background-color: #dff5e1;
+    color: #1e6b2e;
+}
+
+.pesan-error {
+    background-color: #ffe1e1;
+    color: #a12626;
+}
+
+.kartu {
+    background-color: white;
+    width: 450px;
+    max-width: 100%;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+}
+
+.kartu label {
+    display: block;
+    font-weight: bold;
+    color: #444;
+    margin-top: 12px;
+    margin-bottom: 5px;
+}
+
+.kartu label:first-child {
+    margin-top: 0;
+}
+
+.kartu input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+.kartu input:focus {
+    outline: none;
+    border-color: #8b5e83;
+    box-shadow: 0 0 0 3px rgba(139, 94, 131, 0.2);
+}
+
+.kartu .tombol {
+    background-color: #8b5e83;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 18px;
+}
+
+.kartu .tombol:hover {
+    background-color: #70476a;
+}
+
+.tautan {
+    display: block;
+    width: fit-content;
+    margin: 10px auto;
+    color: #70476a;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.tautan:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .halaman {
+        padding: 15px;
+    }
+
+    .kartu {
+        padding: 20px;
+    }
+}
